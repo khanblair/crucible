@@ -672,3 +672,5 @@
 {"kind": "resolution", "signal_time": "2026-11-27 12:15:00+00:00", "outcome": "closed", "pnl_pips": 2.7959, "resolved": "2026-11-28"}
 {"kind": "resolution", "signal_time": "2026-11-27 12:30:00+00:00", "outcome": "closed", "pnl_pips": 2.8087, "resolved": "2026-11-28"}
 {"kind": "resolution", "signal_time": "2026-11-27 12:45:00+00:00", "outcome": "closed", "pnl_pips": 2.8848, "resolved": "2026-11-28"}
+{"kind": "signal", "time": "2026-12-01 07:00:00+00:00", "direction": -1, "entry": 1.08871, "stop": 1.089291262455359, "target": 1.0881287375446411, "params_file": "config/champion_zero.json", "logged": "2026-12-01"}
+{"kind": "resolution", "signal_time": "2026-12-01 07:00:00+00:00", "outcome": "unfilled", "pnl_pips": 0.0, "resolved": "2026-12-01"}
