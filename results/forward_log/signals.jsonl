@@ -674,3 +674,11 @@
 {"kind": "resolution", "signal_time": "2026-11-27 12:45:00+00:00", "outcome": "closed", "pnl_pips": 2.8848, "resolved": "2026-11-28"}
 {"kind": "signal", "time": "2026-12-01 07:00:00+00:00", "direction": -1, "entry": 1.08871, "stop": 1.089291262455359, "target": 1.0881287375446411, "params_file": "config/champion_zero.json", "logged": "2026-12-01"}
 {"kind": "resolution", "signal_time": "2026-12-01 07:00:00+00:00", "outcome": "unfilled", "pnl_pips": 0.0, "resolved": "2026-12-01"}
+{"kind": "signal", "time": "2026-12-03 07:00:00+00:00", "direction": -1, "entry": 1.08192, "stop": 1.0826184042834508, "target": 1.0812215957165492, "params_file": "config/champion_zero.json", "logged": "2026-12-03"}
+{"kind": "signal", "time": "2026-12-03 07:30:00+00:00", "direction": -1, "entry": 1.08213, "stop": 1.0828137006321592, "target": 1.0814462993678409, "params_file": "config/champion_zero.json", "logged": "2026-12-03"}
+{"kind": "signal", "time": "2026-12-03 08:45:00+00:00", "direction": -1, "entry": 1.08182, "stop": 1.0826321148439197, "target": 1.0810078851560803, "params_file": "config/champion_zero.json", "logged": "2026-12-03"}
+{"kind": "signal", "time": "2026-12-03 15:15:00+00:00", "direction": -1, "entry": 1.0808200000000001, "stop": 1.0818845541329958, "target": 1.0797554458670044, "params_file": "config/champion_zero.json", "logged": "2026-12-03"}
+{"kind": "signal", "time": "2026-12-03 15:30:00+00:00", "direction": -1, "entry": 1.08144, "stop": 1.0824767288377817, "target": 1.0804032711622182, "params_file": "config/champion_zero.json", "logged": "2026-12-03"}
+{"kind": "resolution", "signal_time": "2026-12-03 07:00:00+00:00", "outcome": "closed", "pnl_pips": -8.384, "resolved": "2026-12-03"}
+{"kind": "resolution", "signal_time": "2026-12-03 07:30:00+00:00", "outcome": "closed", "pnl_pips": 2.1185, "resolved": "2026-12-03"}
+{"kind": "resolution", "signal_time": "2026-12-03 08:45:00+00:00", "outcome": "closed", "pnl_pips": -9.5211, "resolved": "2026-12-03"}
