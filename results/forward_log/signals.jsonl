@@ -682,3 +682,15 @@
 {"kind": "resolution", "signal_time": "2026-12-03 07:00:00+00:00", "outcome": "closed", "pnl_pips": -8.384, "resolved": "2026-12-03"}
 {"kind": "resolution", "signal_time": "2026-12-03 07:30:00+00:00", "outcome": "closed", "pnl_pips": 2.1185, "resolved": "2026-12-03"}
 {"kind": "resolution", "signal_time": "2026-12-03 08:45:00+00:00", "outcome": "closed", "pnl_pips": -9.5211, "resolved": "2026-12-03"}
+{"kind": "signal", "time": "2026-12-03 14:45:00+00:00", "direction": -1, "entry": 1.08066, "stop": 1.0816384814335702, "target": 1.0796815185664297, "params_file": "config/champion_zero.json", "logged": "2026-12-04"}
+{"kind": "signal", "time": "2026-12-04 07:30:00+00:00", "direction": -1, "entry": 1.07976, "stop": 1.0804972723663704, "target": 1.0790227276336297, "params_file": "config/champion_zero.json", "logged": "2026-12-04"}
+{"kind": "signal", "time": "2026-12-04 08:00:00+00:00", "direction": -1, "entry": 1.07992, "stop": 1.0806473930097784, "target": 1.0791926069902216, "params_file": "config/champion_zero.json", "logged": "2026-12-04"}
+{"kind": "signal", "time": "2026-12-04 08:30:00+00:00", "direction": -1, "entry": 1.08085, "stop": 1.0816349970339418, "target": 1.0800650029660583, "params_file": "config/champion_zero.json", "logged": "2026-12-04"}
+{"kind": "signal", "time": "2026-12-04 09:30:00+00:00", "direction": -1, "entry": 1.07968, "stop": 1.080608059670096, "target": 1.078751940329904, "params_file": "config/champion_zero.json", "logged": "2026-12-04"}
+{"kind": "resolution", "signal_time": "2026-12-03 15:15:00+00:00", "outcome": "unfilled", "pnl_pips": 0.0, "resolved": "2026-12-04"}
+{"kind": "resolution", "signal_time": "2026-12-03 15:30:00+00:00", "outcome": "closed", "pnl_pips": 6.6336, "resolved": "2026-12-04"}
+{"kind": "resolution", "signal_time": "2026-12-03 14:45:00+00:00", "outcome": "unfilled", "pnl_pips": 0.0, "resolved": "2026-12-04"}
+{"kind": "resolution", "signal_time": "2026-12-04 07:30:00+00:00", "outcome": "unfilled", "pnl_pips": 0.0, "resolved": "2026-12-04"}
+{"kind": "resolution", "signal_time": "2026-12-04 08:00:00+00:00", "outcome": "closed", "pnl_pips": -8.6739, "resolved": "2026-12-04"}
+{"kind": "resolution", "signal_time": "2026-12-04 08:30:00+00:00", "outcome": "closed", "pnl_pips": 2.625, "resolved": "2026-12-04"}
+{"kind": "resolution", "signal_time": "2026-12-04 09:30:00+00:00", "outcome": "unfilled", "pnl_pips": 0.0, "resolved": "2026-12-04"}
