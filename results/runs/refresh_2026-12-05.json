@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-05",
+  "type": "refresh",
+  "previous_last_date": "2026-12-04",
+  "new_last_date": "2026-12-04",
+  "advanced": false,
+  "stale_trading_days": 0,
+  "rejected_days": [],
+  "unreachable_days": [
+    "2026-12-04"
+  ],
+  "fallback_used": false,
+  "fallback_dates": []
+}
