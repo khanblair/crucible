@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-07",
+  "type": "regime",
+  "decision": {
+    "regime": "trending",
+    "rule": "2: a quiet trend is still a trend",
+    "adx": 27.76,
+    "atr": 0.00107,
+    "atr_percentile": 57.0
+  },
+  "stale": true,
+  "swapped": false
+}
