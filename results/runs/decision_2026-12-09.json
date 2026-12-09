@@ -23,19 +23,19 @@
     "entry_buffer_pips": 2.0
   },
   "candidate_oos": {
-    "n_trades": 67,
-    "net_profit_pips": -284.09,
-    "expectancy_pips": -4.2401,
-    "win_rate": 0.4478,
-    "profit_factor": 0.6531,
+    "n_trades": 68,
+    "net_profit_pips": -272.0604,
+    "expectancy_pips": -4.0009,
+    "win_rate": 0.4559,
+    "profit_factor": 0.6678,
     "max_drawdown": 0.2841
   },
   "baseline_oos": {
-    "n_trades": 96,
-    "net_profit_pips": -280.779,
-    "expectancy_pips": -2.9248,
-    "win_rate": 0.4688,
-    "profit_factor": 0.5499,
+    "n_trades": 97,
+    "net_profit_pips": -273.9593,
+    "expectancy_pips": -2.8243,
+    "win_rate": 0.4742,
+    "profit_factor": 0.5608,
     "max_drawdown": 0.2808
   },
   "accepted": false,
@@ -43,12 +43,12 @@
     {
       "name": "improvement",
       "passed": false,
-      "detail": "candidate -284.09 vs baseline -280.779 (+10% required)"
+      "detail": "candidate -272.0604 vs baseline -273.9593 (+10% required)"
     },
     {
       "name": "trade_floor",
       "passed": true,
-      "detail": "67 trades (floor 30)"
+      "detail": "68 trades (floor 30)"
     },
     {
       "name": "drawdown_ceiling",
@@ -58,12 +58,12 @@
     {
       "name": "win_rate_floor",
       "passed": true,
-      "detail": "44.78% (floor 40%)"
+      "detail": "45.59% (floor 40%)"
     },
     {
       "name": "consistency",
       "passed": false,
-      "detail": "test -284.09 vs train 950.4168 pips"
+      "detail": "test -272.0604 vs train 950.4168 pips"
     }
   ],
   "champion": {
