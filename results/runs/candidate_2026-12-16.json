@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "type": "candidate",
+  "regime": "trending",
+  "genome": "baseline",
+  "params": {
+    "rsi_buy_low": 44.69936466151102,
+    "rsi_buy_high": 71.97350237126065,
+    "rsi_sell_low": 25.38887234091689,
+    "rsi_sell_high": 60.12486013079598,
+    "atr_stop_mult": 2.9589065867741478,
+    "atr_target_mult": 2.9585456501460876,
+    "max_body_atr": 0.7026775578152378,
+    "entry_buffer_pips": 0.87100018251128
+  },
+  "train_metrics": {
+    "n_trades": 210,
+    "net_profit_pips": 1017.8837,
+    "expectancy_pips": 4.8471,
+    "win_rate": 0.6571,
+    "profit_factor": 1.6648,
+    "max_drawdown": 0.0744
+  },
+  "baseline_file": "config/regimes/trending.json",
+  "oos_start": "2026-02-15 00:45:00+00:00",
+  "oos_end": "2026-06-15 00:45:00+00:00",
+  "holdout_start": "2026-06-16 00:45:00+00:00",
+  "evaluated": true
+}
