@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-17",
+  "type": "regime",
+  "decision": {
+    "regime": "high_volatility",
+    "rule": "1: high volatility outranks everything",
+    "adx": 34.89,
+    "atr": 0.00152,
+    "atr_percentile": 93.7
+  },
+  "stale": true,
+  "swapped": true
+}
